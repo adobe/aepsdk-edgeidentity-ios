@@ -1,9 +1,9 @@
 #!/bin/bash
-SWIFTLINT=./Pods/SwiftLint/swiftlint
+SWIFTLINT=swiftlint
 CONFIG=.swiftlint.yml
 
 if ! command -v "${SWIFTLINT}" &> /dev/null; then
-	echo "${SWIFTLINT} is not installed. Please run 'pod install'."
+	echo "${SWIFTLINT} is not installed. Please run 'brew install swiftlint'."
 	exit 0
 fi
 

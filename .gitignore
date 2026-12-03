@@ -20,6 +20,7 @@ SampleApps/AEPIdentityEdgeSampleApp/build
 ci/*
 out/*
 TestProject/*
+Swift6Consumer/
 
 DerivedData/
 *.moved-aside
@@ -50,7 +51,8 @@ playground.xcworkspace
 # Add this line if you want to avoid checking in source code from Swift Package Manager dependencies.
 # Packages/
 # Package.pins
-  Package.resolved
+# A library must not pin its consumers; the test and sample app projects commit their own Package.resolved.
+/Package.resolved
 # *.xcodeproj
 #
 # Xcode automatically generates this directory with a .xcworkspacedata file and xcuserdata
@@ -99,3 +101,6 @@ Pods/
 # Bundler
 .bundle/
 vendor/
+
+## Prebuilt core XCFrameworks downloaded by `make setup-deps`
+.deps/

@@ -18,8 +18,6 @@ opt_in_rules: # some rules are opt-in only
 - vertical_parameter_alignment_on_call
 excluded: # paths to ignore during linting
 - Carthage
-- SampleApps/*/Pods
-- Pods
 - .build
 
 analyzer_rules:
