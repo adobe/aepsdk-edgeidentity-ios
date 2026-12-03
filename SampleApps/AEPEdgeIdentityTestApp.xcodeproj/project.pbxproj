@@ -686,8 +686,8 @@
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/adobe/aepsdk-assurance-ios.git";
 			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 5.0.3;
+				branch = "ios-27";
+				kind = branch;
 			};
 		};
 		DD14A5292E3C934EF94AB42D /* XCRemoteSwiftPackageReference "aepsdk-core-ios" */ = {
