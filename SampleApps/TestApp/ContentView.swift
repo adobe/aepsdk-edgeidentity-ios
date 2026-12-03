@@ -11,7 +11,6 @@
 //
 import AdSupport
 import AEPCore
-import AEPEdgeConsent
 import AEPEdgeIdentity
 import AEPIdentity
 import AppTrackingTransparency
@@ -304,16 +303,6 @@ struct AdvertisingIdentifierView: View {
     @State var adIdText: String = ""
     @State var trackingAuthorizationResultText: String = ""
 
-    func getConsents() {
-        Consent.getConsents { consents, error in
-            if let consents = consents {
-                print(consents)
-            } else if let error = error {
-                print("Error getting consents: \(error)")
-            }
-        }
-    }
-
     /// Updates view for ad ID related elements
     func setDeviceAdvertisingIdentifier() {
         let isTrackingAuthorized = AdIdUtils.isTrackingAuthorized()
@@ -382,9 +371,6 @@ struct AdvertisingIdentifierView: View {
                     }
                     .padding()
                 }
-                Button("Get current consents", action: {
-                    getConsents()
-                })
             }
         }
 
