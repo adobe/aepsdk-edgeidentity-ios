@@ -1,6 +1,5 @@
 # Adobe Experience Platform Edge Identity Mobile Extension
 
-[![CocoaPods](https://img.shields.io/github/v/release/adobe/aepsdk-edgeidentity-ios?label=CocoaPods&logo=apple&logoColor=white&color=orange)](https://cocoapods.org/pods/AEPEdgeIdentity)
 [![SPM](https://img.shields.io/github/v/release/adobe/aepsdk-edgeidentity-ios?label=SPM&logo=apple&logoColor=white&color=orange)](https://github.com/adobe/aepsdk-edgeidentity-ios/releases)
 [![CircleCI](https://img.shields.io/circleci/project/github/adobe/aepsdk-edgeidentity-ios/main.svg?label=Build&logo=circleci)](https://circleci.com/gh/adobe/workflows/aepsdk-edgeidentity-ios)
 [![Code Coverage](https://img.shields.io/codecov/c/github/adobe/aepsdk-edgeidentity-ios/main.svg?label=Coverage&logo=codecov)](https://codecov.io/gh/adobe/aepsdk-edgeidentity-ios/branch/main)
@@ -16,27 +15,7 @@ The AEP Edge Identity mobile extension enables handling of user identity data fr
 
 ## Installation
 
-These are currently the supported installation options:
-
-### [CocoaPods](https://guides.cocoapods.org/using/using-cocoapods.html)
-
-```ruby
-# Podfile
-use_frameworks!
-
-# for app development, include all the following pods
-target 'YOUR_TARGET_NAME' do
-	pod 'AEPEdgeIdentity'
- 	pod 'AEPCore'
- 	pod 'AEPEdge'
-end
-```
-
-Replace `YOUR_TARGET_NAME` and then, in the `Podfile` directory, type:
-
-```ruby
-$ pod install
-```
+Swift Package Manager is the supported installation option. CocoaPods is no longer supported.
 
 ### [Swift Package Manager](https://github.com/apple/swift-package-manager)
 
@@ -72,28 +51,19 @@ To generate an `AEPEdgeIdentity.xcframework`, run the following command:
 $ make archive
 ```
 
-This generates the xcframework under the `build` folder. Drag and drop all the `.xcframeworks` to your app target in Xcode.
+This downloads the released AEPCore, AEPServices and AEPRulesEngine XCFrameworks into `.deps` (`make setup-deps`, version set by `AEPCORE_VERSION` in the `Makefile`) and generates the xcframework under the `build` folder. Drag and drop all the `.xcframeworks` to your app target in Xcode.
 
 ## Development
 
-The first time you clone or download the project, you should run the following from the root directory to setup the environment:
+The project uses Swift Package Manager only. There is no workspace and no setup step; Xcode resolves the packages when a project is opened.
 
-~~~
-make pod-install
-~~~
+| Project | Contents | Open with |
+| --- | --- | --- |
+| `TestApps/AEPEdgeIdentitySPMTests/AEPEdgeIdentitySPMTests.xcodeproj` | Unit and functional tests. Uses this checkout of AEPEdgeIdentity and resolves AEPCore and [AEPTestUtils](https://github.com/adobe/aepsdk-testutils-ios) by URL. | `make open-tests` |
+| `SampleApps/AEPEdgeIdentityTestApp.xcodeproj` | Sample apps `TestApp` (iOS), `TestApptvOS` and `TestAppObjC`. Uses this checkout of AEPEdgeIdentity and resolves the other AEP packages by URL. | `make open-app` |
+| `AEPEdgeIdentity.xcodeproj` | Framework target used only to build the release XCFramework. | `make open` |
 
-Subsequently, you can make sure your environment is updated by running the following:
-
-~~~
-make pod-update
-~~~
-
-#### Open the Xcode workspace
-Open the workspace in Xcode by running the following command from the root directory of the repository:
-
-~~~
-make open
-~~~
+To try local changes of a dependency (for example AEPCore), drag its checkout into the open test or sample app project in Xcode. Xcode uses the local package instead of the remote one. Do not commit that change.
 
 #### Command line integration
 
@@ -102,6 +72,22 @@ You can run all the test suites from command line:
 ~~~
 make test
 ~~~
+
+Other useful targets:
+
+| Command | Description |
+| --- | --- |
+| `make unit-test-ios`, `make functional-test-ios`, `make unit-test-tvos`, `make functional-test-tvos` | Run one test suite |
+| `make build-sample-apps` | Build every sample app |
+| `make check-test-setup` | Check that `Package.swift` ships no test code, every test file is in the test project and the framework project matches `Package.swift` |
+| `make test-SPM-integration` | Build a Swift package that depends on this checkout |
+| `make build-swift6`, `make test-swift6-consumer` | Build the SDK in Swift 6 language mode and a Swift 6 consumer |
+| `make build-min-toolchain` | Build the package with the toolchain on the PATH (CI runs it on Xcode 15.4) |
+| `make lint` | Run SwiftLint (install it with `brew install swiftlint`) |
+
+### Kept until aepsdk-commons is fixed
+
+CI runs on CircleCI (`.circleci/config.yml`) and on GitHub Actions. The GitHub workflows (`build-and-test.yml`, `release.yml`, `update-versions.yml`) call the shared [aepsdk-commons](https://github.com/adobe/aepsdk-commons) workflows, which still run CocoaPods steps. Until those steps become optional, this repository keeps a stub `Gemfile` (for `bundle install`) and the no-op `make ci-pod-install` and `make test-podspec` targets. CocoaPods is not used anywhere else.
 
 ## Related Projects
 
