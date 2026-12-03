@@ -26,12 +26,6 @@ on:
         required: true
         default: true
 
-      pod-publish-extensions:
-        description: 'Publish AEPEdgeIdentity to Cocoapods.'
-        type: boolean
-        required: true
-        default: true
-
 jobs:
   release:
     permissions:
@@ -39,8 +33,9 @@ jobs:
     uses: adobe/aepsdk-commons/.github/workflows/ios-release.yml@gha-ios-5.3.5
     with:
       tag: ${{ github.event.inputs.tag }}
-      xcode-version: '16.4'
+      xcode-version: '27.0'
       create-github-release: ${{ github.event.inputs.create-github-release == 'true' && 'AEPEdgeIdentity' || '' }}
-      pod-publish-extensions: ${{ github.event.inputs.pod-publish-extensions == 'true' && 'AEPEdgeIdentity' || '' }}
-      version-validation-paths: AEPEdgeIdentity.podspec, AEPEdgeIdentity.xcodeproj/project.pbxproj, Sources/IdentityConstants.swift
+      # CocoaPods distribution was removed; no pods are published.
+      pod-publish-extensions: ''
+      version-validation-paths: AEPEdgeIdentity.xcodeproj/project.pbxproj, Sources/IdentityConstants.swift
     secrets: inherit

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Scheme
-   LastUpgradeVersion = "1520"
+   LastUpgradeVersion = "2700"
    version = "1.3">
    <BuildAction
       parallelizeBuildables = "YES"
@@ -14,10 +14,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "2EDF616C287CC36B007DCFCC"
+               BlueprintIdentifier = "682695A6475A3087C9E409A9"
                BuildableName = "TestApptvOS.app"
                BlueprintName = "TestApptvOS"
-               ReferencedContainer = "container:AEPEdgeIdentity.xcodeproj">
+               ReferencedContainer = "container:AEPEdgeIdentityTestApp.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -26,7 +26,8 @@
       buildConfiguration = "Debug"
       selectedDebuggerIdentifier = "Xcode.DebuggerFoundation.Debugger.LLDB"
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
-      shouldUseLaunchSchemeArgsEnv = "YES">
+      shouldUseLaunchSchemeArgsEnv = "YES"
+      codeCoverageEnabled = "YES">
       <Testables>
       </Testables>
    </TestAction>
@@ -44,10 +45,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "2EDF616C287CC36B007DCFCC"
+            BlueprintIdentifier = "682695A6475A3087C9E409A9"
             BuildableName = "TestApptvOS.app"
             BlueprintName = "TestApptvOS"
-            ReferencedContainer = "container:AEPEdgeIdentity.xcodeproj">
+            ReferencedContainer = "container:AEPEdgeIdentityTestApp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -61,10 +62,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "2EDF616C287CC36B007DCFCC"
+            BlueprintIdentifier = "682695A6475A3087C9E409A9"
             BuildableName = "TestApptvOS.app"
             BlueprintName = "TestApptvOS"
-            ReferencedContainer = "container:AEPEdgeIdentity.xcodeproj">
+            ReferencedContainer = "container:AEPEdgeIdentityTestApp.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

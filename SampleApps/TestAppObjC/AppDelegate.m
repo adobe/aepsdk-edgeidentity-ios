@@ -14,9 +14,7 @@
 
 @import AEPCore;
 @import AEPServices;
-@import AEPEdge;
 @import AEPEdgeIdentity;
-@import AEPEdgeConsent;
 
 @interface AppDelegate ()
 
@@ -31,7 +29,7 @@
     
     [AEPMobileCore setLogLevel: AEPLogLevelTrace];
     [AEPMobileCore configureWithAppId: ENVIRONMENT_FILE_ID];
-    [AEPMobileCore registerExtensions:@[AEPMobileEdge.class, AEPMobileEdgeIdentity.class, AEPMobileEdgeConsent.class] completion:nil];
+    [AEPMobileCore registerExtensions:@[AEPMobileEdgeIdentity.class] completion:nil];
     return YES;
 }
 

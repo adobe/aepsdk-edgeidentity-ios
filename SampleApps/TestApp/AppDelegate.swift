@@ -11,8 +11,6 @@
 //
 
 import AEPCore
-import AEPEdge
-import AEPEdgeConsent
 import AEPEdgeIdentity
 import AEPServices
 import Compression
@@ -31,7 +29,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
 
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
-        var extensions: [NSObject.Type] = [Identity.self, Edge.self, Consent.self]
+        var extensions: [NSObject.Type] = [Identity.self]
         // MARK: TODO remove this once Assurance has tvOS support.
         #if os(iOS)
         extensions.append(Assurance.self)

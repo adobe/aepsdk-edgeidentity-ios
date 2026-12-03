@@ -22,118 +22,25 @@
 
 /* Begin PBXBuildFile section */
 		2ECF038227ED68AC00B3C1DC /* Event+Identity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ECF038127ED68AC00B3C1DC /* Event+Identity.swift */; };
-		2ED365D528496BD600D2F717 /* IdentityGetUrlVariablesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ED365D428496BD600D2F717 /* IdentityGetUrlVariablesTests.swift */; };
-		2EDF6171287CC36B007DCFCC /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAD0F78283C155E00490A1F /* SceneDelegate.swift */; };
-		2EDF6172287CC36B007DCFCC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF6493D25C097560012A4C5 /* AppDelegate.swift */; };
-		2EDF6173287CC36B007DCFCC /* AdIdUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C820A872836F19C00609575 /* AdIdUtils.swift */; };
-		2EDF6174287CC36B007DCFCC /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BABAB25BBC4BA00B08CC0 /* ContentView.swift */; };
-		2EDF6177287CC36B007DCFCC /* AppTrackingTransparency.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4CC3D10627D2CFD70055ACC6 /* AppTrackingTransparency.framework */; };
-		2EDF6179287CC36B007DCFCC /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D43BABB025BBC4BB00B08CC0 /* Preview Assets.xcassets */; };
-		2EDF617B287CC36B007DCFCC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D43BABAD25BBC4BB00B08CC0 /* Assets.xcassets */; };
 		2EE7E6EA27FE5C3B00C4B12A /* URLUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EE7E6E927FE5C3B00C4B12A /* URLUtils.swift */; };
-		2EE7E6ED27FE9D8600C4B12A /* URLUtilsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EE7E6EB27FE9D2F00C4B12A /* URLUtilsTests.swift */; };
-		3E5401F1480C92FDBCEEC907 /* IdentityOperationalDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 871856BEA5EA74D401BE6EB9 /* IdentityOperationalDataTests.swift */; };
-		4C4B7D8C27A0CA2F00C0CE25 /* IdentityAdIDTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4B7D8B27A0CA2F00C0CE25 /* IdentityAdIDTests.swift */; };
-		4C4B7D9027A0CAC900C0CE25 /* Event+Identity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C4B7D8D27A0CAC900C0CE25 /* Event+Identity.swift */; };
-		4C4B7D9127A1114600C0CE25 /* IdentityConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BAB7125BBAFC700B08CC0 /* IdentityConstants.swift */; };
-		4C4B7D9227A111A500C0CE25 /* IdentityConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BAB7125BBAFC700B08CC0 /* IdentityConstants.swift */; };
-		4C820A882836F19C00609575 /* AdIdUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C820A872836F19C00609575 /* AdIdUtils.swift */; };
-		4CAD0F79283C155E00490A1F /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CAD0F78283C155E00490A1F /* SceneDelegate.swift */; };
-		4CAD0F7B283C302400490A1F /* TestApp.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4CAD0F7A283C302400490A1F /* TestApp.storyboard */; };
-		4CC3D10727D2CFD70055ACC6 /* AppTrackingTransparency.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4CC3D10627D2CFD70055ACC6 /* AppTrackingTransparency.framework */; };
-		50641308119217B7683A86AA /* Pods_AEPEdgeIdentity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3F955AF4EC8D3303E0E75A85 /* Pods_AEPEdgeIdentity.framework */; };
-		5E219F778EB54EE70710C0D2 /* CollectionAwareMockDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 583F02E600BC8F9ABC6A675B /* CollectionAwareMockDataStore.swift */; };
 		60607518B4B1BF3B70FE1D0B /* OperationalDataSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7762280407335D715F297301 /* OperationalDataSync.swift */; };
-		61F41CC3CE6E392653635464 /* CollectionAwareMockDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 583F02E600BC8F9ABC6A675B /* CollectionAwareMockDataStore.swift */; };
-		6793B4F4D52F11EC1B1A5A85 /* OperationalDataDeduplicatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8195B889183C06B9E5CA2DE2 /* OperationalDataDeduplicatorTests.swift */; };
-		69F6A2B424ECFBC175619B06 /* OperationalDataSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7762280407335D715F297301 /* OperationalDataSync.swift */; };
-		6C83D252831B862FDB67D2E8 /* Pods_TestApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A5912AA86D48F7E66E10AC83 /* Pods_TestApp.framework */; };
-		6E74B57ABB4FECD054878A88 /* OperationalDataSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7762280407335D715F297301 /* OperationalDataSync.swift */; };
-		6E80E481DE3A53282C35B828 /* Pods_FunctionalTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3C134E35F086FEE3EBB3C1E8 /* Pods_FunctionalTests.framework */; };
-		7B1D076BED1CBA5F1B3A2646 /* Pods_UnitTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D32C1448F1838E6E028C4D67 /* Pods_UnitTests.framework */; };
-		AA000002000000000000AA01 /* IdentityTimezoneTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000001000000000000AA01 /* IdentityTimezoneTests.swift */; };
-		AA000004000000000000AA01 /* IdentityTimezoneEventTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000003000000000000AA01 /* IdentityTimezoneEventTests.swift */; };
 		AA000006000000000000AA01 /* ProfileAttributeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000005000000000000AA01 /* ProfileAttributeHandler.swift */; };
 		AA000008000000000000AA01 /* TimeZoneAttributeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000007000000000000AA01 /* TimeZoneAttributeHandler.swift */; };
-		AA000010000000000000AA01 /* ProfileAttributeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000005000000000000AA01 /* ProfileAttributeHandler.swift */; };
-		AA000012000000000000AA01 /* TimeZoneAttributeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000007000000000000AA01 /* TimeZoneAttributeHandler.swift */; };
-		AA000014000000000000AA01 /* TimeZoneAttributeHandlerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000013000000000000AA01 /* TimeZoneAttributeHandlerTests.swift */; };
-		AA000016000000000000AA01 /* ProfileAttributeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000005000000000000AA01 /* ProfileAttributeHandler.swift */; };
-		AA000018000000000000AA01 /* TimeZoneAttributeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA000007000000000000AA01 /* TimeZoneAttributeHandler.swift */; };
-		ADA08ECF8DE574D4021875E2 /* Pods_TestApptvOS.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1DD402FC404C7E0DF4F16DC0 /* Pods_TestApptvOS.framework */; };
-		B26F1EF96B502216B5F82530 /* OperationalDataDeduplicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EBFDBFC79A1385DAD82221A /* OperationalDataDeduplicator.swift */; };
-		B4C3683F014E484CC244191C /* Pods_TestAppObjC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E21DA6B9159175183322A361 /* Pods_TestAppObjC.framework */; };
-		B6F27EC02609146800C50A04 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = B6F27EBF2609146800C50A04 /* AppDelegate.m */; };
-		B6F27EC62609146800C50A04 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = B6F27EC52609146800C50A04 /* ViewController.m */; };
-		B6F27EC92609146800C50A04 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B6F27EC72609146800C50A04 /* Main.storyboard */; };
-		B6F27ECB2609146A00C50A04 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B6F27ECA2609146A00C50A04 /* Assets.xcassets */; };
-		B6F27ECE2609146A00C50A04 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B6F27ECC2609146A00C50A04 /* LaunchScreen.storyboard */; };
-		B6F27ED12609146A00C50A04 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = B6F27ED02609146A00C50A04 /* main.m */; };
 		BFF6491B25BFD1990012A4C5 /* ECID.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF6491A25BFD1990012A4C5 /* ECID.swift */; };
 		BFF6492125BFD1CB0012A4C5 /* IdentityProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF6492025BFD1CB0012A4C5 /* IdentityProperties.swift */; };
 		BFF6492725BFD3160012A4C5 /* Identity+PublicAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF6492625BFD3160012A4C5 /* Identity+PublicAPI.swift */; };
 		BFF6492D25C087720012A4C5 /* IdentityState.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF6492C25C087720012A4C5 /* IdentityState.swift */; };
-		BFF6493E25C097560012A4C5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF6493D25C097560012A4C5 /* AppDelegate.swift */; };
-		BFF6497A25C09ED80012A4C5 /* IdentityPublicAPITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF6497925C09ED80012A4C5 /* IdentityPublicAPITests.swift */; };
-		BFF6498F25C0AC0F0012A4C5 /* ECIDTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF6498E25C0AC0F0012A4C5 /* ECIDTests.swift */; };
-		BFF6499B25C0ACC00012A4C5 /* IdentityPropertiesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF6499A25C0ACC00012A4C5 /* IdentityPropertiesTests.swift */; };
-		BFF649A125C0D29D0012A4C5 /* IdentityStateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF649A025C0D29D0012A4C5 /* IdentityStateTests.swift */; };
 		BFF649AD25C0EFE10012A4C5 /* IdentityMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF649AC25C0EFE10012A4C5 /* IdentityMap.swift */; };
-		BFF649B725C0FC810012A4C5 /* IdentityMapTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF649B625C0FC810012A4C5 /* IdentityMapTests.swift */; };
-		BFF64A6025C4C63F0012A4C5 /* EdgeIdentity+IdentityDirectTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF64A5A25C4C5410012A4C5 /* EdgeIdentity+IdentityDirectTests.swift */; };
-		BFF64AEB25C8A9B40012A4C5 /* MockExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF64AE725C8A9B40012A4C5 /* MockExtension.swift */; };
-		BFF64AEC25C8A9B40012A4C5 /* MockExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFF64AE725C8A9B40012A4C5 /* MockExtension.swift */; };
 		D43BAB1525BBA4F700B08CC0 /* AEPEdgeIdentity.h in Headers */ = {isa = PBXBuildFile; fileRef = D43BAB1325BBA4F700B08CC0 /* AEPEdgeIdentity.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		D43BAB2825BBA8A900B08CC0 /* IdentityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BAB2725BBA8A900B08CC0 /* IdentityTests.swift */; };
-		D43BAB2A25BBA8A900B08CC0 /* AEPEdgeIdentity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D43BAB1025BBA4F700B08CC0 /* AEPEdgeIdentity.framework */; };
-		D43BAB3B25BBA8C700B08CC0 /* AEPEdgeIdentity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D43BAB1025BBA4F700B08CC0 /* AEPEdgeIdentity.framework */; };
 		D43BAB6A25BBAF6100B08CC0 /* Identity.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BAB6925BBAF6000B08CC0 /* Identity.swift */; };
 		D43BAB7225BBAFC700B08CC0 /* IdentityConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BAB7125BBAFC700B08CC0 /* IdentityConstants.swift */; };
-		D43BABAC25BBC4BA00B08CC0 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D43BABAB25BBC4BA00B08CC0 /* ContentView.swift */; };
-		D43BABAE25BBC4BB00B08CC0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D43BABAD25BBC4BB00B08CC0 /* Assets.xcassets */; };
-		D43BABB125BBC4BB00B08CC0 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D43BABB025BBC4BB00B08CC0 /* Preview Assets.xcassets */; };
-		D4498376284AB0A000468A95 /* AppTrackingTransparency.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4CC3D10627D2CFD70055ACC6 /* AppTrackingTransparency.framework */; };
-		D4498378284AB27300468A95 /* AdSupport.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D4498377284AB27300468A95 /* AdSupport.framework */; };
+		E1D0C0DE0000000000000011 /* AEPCore.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = E1D0C0DE0000000000000001 /* AEPCore.xcframework */; };
+		E1D0C0DE0000000000000012 /* AEPRulesEngine.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = E1D0C0DE0000000000000002 /* AEPRulesEngine.xcframework */; };
+		E1D0C0DE0000000000000013 /* AEPServices.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = E1D0C0DE0000000000000003 /* AEPServices.xcframework */; };
 		EB9EE9227905ADA242294C8D /* OperationalDataDeduplicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EBFDBFC79A1385DAD82221A /* OperationalDataDeduplicator.swift */; };
-		FE556EFCFFFCCCFC8DEB7679 /* OperationalDataDeduplicator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EBFDBFC79A1385DAD82221A /* OperationalDataDeduplicator.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		2EDF616E287CC36B007DCFCC /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D43BAB0725BBA4F700B08CC0 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D43BAB0F25BBA4F700B08CC0;
-			remoteInfo = AEPIdentityEdge;
-		};
-		B691DBBA260985BA00BC6B08 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D43BAB0725BBA4F700B08CC0 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D43BAB0F25BBA4F700B08CC0;
-			remoteInfo = AEPEdgeIdentity;
-		};
-		BFF649DF25C160B60012A4C5 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D43BAB0725BBA4F700B08CC0 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D43BAB0F25BBA4F700B08CC0;
-			remoteInfo = AEPIdentityEdge;
-		};
-		D43BAB2B25BBA8A900B08CC0 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D43BAB0725BBA4F700B08CC0 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D43BAB0F25BBA4F700B08CC0;
-			remoteInfo = AEPIdentityEdge;
-		};
-		D43BAB3C25BBA8C700B08CC0 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = D43BAB0725BBA4F700B08CC0 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = D43BAB0F25BBA4F700B08CC0;
-			remoteInfo = AEPIdentityEdge;
-		};
 		D45D74AC25FB1C0000D6FFDE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = D43BAB0725BBA4F700B08CC0 /* Project object */;
@@ -144,138 +51,35 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		1DB983800FEA77BE0A7A8139 /* Pods-AEPEdgeIdentity.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPEdgeIdentity.release.xcconfig"; path = "Target Support Files/Pods-AEPEdgeIdentity/Pods-AEPEdgeIdentity.release.xcconfig"; sourceTree = "<group>"; };
-		1DD402FC404C7E0DF4F16DC0 /* Pods_TestApptvOS.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TestApptvOS.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		2C0F16D2707DE08114490890 /* Pods-TestApptvOS.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TestApptvOS.release.xcconfig"; path = "Target Support Files/Pods-TestApptvOS/Pods-TestApptvOS.release.xcconfig"; sourceTree = "<group>"; };
 		2ECF038127ED68AC00B3C1DC /* Event+Identity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Event+Identity.swift"; sourceTree = "<group>"; };
-		2ED365D428496BD600D2F717 /* IdentityGetUrlVariablesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityGetUrlVariablesTests.swift; sourceTree = "<group>"; };
-		2EDF6181287CC36B007DCFCC /* TestApptvOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestApptvOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2EE7E6E927FE5C3B00C4B12A /* URLUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLUtils.swift; sourceTree = "<group>"; };
-		2EE7E6EB27FE9D2F00C4B12A /* URLUtilsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLUtilsTests.swift; sourceTree = "<group>"; };
-		3C134E35F086FEE3EBB3C1E8 /* Pods_FunctionalTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FunctionalTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		3F04018E98F361A0DA81EAF3 /* Pods-TestAppObjC.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TestAppObjC.release.xcconfig"; path = "Target Support Files/Pods-TestAppObjC/Pods-TestAppObjC.release.xcconfig"; sourceTree = "<group>"; };
-		3F955AF4EC8D3303E0E75A85 /* Pods_AEPEdgeIdentity.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AEPEdgeIdentity.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		4C4B7D8B27A0CA2F00C0CE25 /* IdentityAdIDTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = IdentityAdIDTests.swift; sourceTree = "<group>"; };
-		4C4B7D8D27A0CAC900C0CE25 /* Event+Identity.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Event+Identity.swift"; sourceTree = "<group>"; };
-		4C820A872836F19C00609575 /* AdIdUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdIdUtils.swift; sourceTree = "<group>"; };
-		4CAD0F78283C155E00490A1F /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		4CAD0F7A283C302400490A1F /* TestApp.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = TestApp.storyboard; sourceTree = "<group>"; };
-		4CC3D10627D2CFD70055ACC6 /* AppTrackingTransparency.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppTrackingTransparency.framework; path = System/Library/Frameworks/AppTrackingTransparency.framework; sourceTree = SDKROOT; };
-		583F02E600BC8F9ABC6A675B /* CollectionAwareMockDataStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CollectionAwareMockDataStore.swift; sourceTree = "<group>"; };
 		5EBFDBFC79A1385DAD82221A /* OperationalDataDeduplicator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OperationalDataDeduplicator.swift; sourceTree = "<group>"; };
 		7762280407335D715F297301 /* OperationalDataSync.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OperationalDataSync.swift; sourceTree = "<group>"; };
-		7E694C5C8D2173BAD8F11953 /* Pods-TestApptvOS.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TestApptvOS.debug.xcconfig"; path = "Target Support Files/Pods-TestApptvOS/Pods-TestApptvOS.debug.xcconfig"; sourceTree = "<group>"; };
-		8195B889183C06B9E5CA2DE2 /* OperationalDataDeduplicatorTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = OperationalDataDeduplicatorTests.swift; sourceTree = "<group>"; };
-		871856BEA5EA74D401BE6EB9 /* IdentityOperationalDataTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IdentityOperationalDataTests.swift; sourceTree = "<group>"; };
-		A5912AA86D48F7E66E10AC83 /* Pods_TestApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TestApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		AA000001000000000000AA01 /* IdentityTimezoneTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityTimezoneTests.swift; sourceTree = "<group>"; };
-		AA000003000000000000AA01 /* IdentityTimezoneEventTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityTimezoneEventTests.swift; sourceTree = "<group>"; };
 		AA000005000000000000AA01 /* ProfileAttributeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileAttributeHandler.swift; sourceTree = "<group>"; };
 		AA000007000000000000AA01 /* TimeZoneAttributeHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeZoneAttributeHandler.swift; sourceTree = "<group>"; };
-		AA000013000000000000AA01 /* TimeZoneAttributeHandlerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeZoneAttributeHandlerTests.swift; sourceTree = "<group>"; };
-		AD3C06AABA5F980EB6685383 /* Pods-TestAppObjC.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TestAppObjC.debug.xcconfig"; path = "Target Support Files/Pods-TestAppObjC/Pods-TestAppObjC.debug.xcconfig"; sourceTree = "<group>"; };
-		B6F27EBC2609146800C50A04 /* TestAppObjC.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestAppObjC.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		B6F27EBE2609146800C50A04 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
-		B6F27EBF2609146800C50A04 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
-		B6F27EC42609146800C50A04 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
-		B6F27EC52609146800C50A04 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
-		B6F27EC82609146800C50A04 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		B6F27ECA2609146A00C50A04 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		B6F27ECD2609146A00C50A04 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		B6F27ECF2609146A00C50A04 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		B6F27ED02609146A00C50A04 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
-		BCC70E689958CCD42A4DAA8A /* Pods-UnitTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UnitTests.release.xcconfig"; path = "Target Support Files/Pods-UnitTests/Pods-UnitTests.release.xcconfig"; sourceTree = "<group>"; };
 		BFF6491A25BFD1990012A4C5 /* ECID.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ECID.swift; sourceTree = "<group>"; };
 		BFF6492025BFD1CB0012A4C5 /* IdentityProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityProperties.swift; sourceTree = "<group>"; };
 		BFF6492625BFD3160012A4C5 /* Identity+PublicAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Identity+PublicAPI.swift"; sourceTree = "<group>"; };
 		BFF6492C25C087720012A4C5 /* IdentityState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityState.swift; sourceTree = "<group>"; };
-		BFF6493D25C097560012A4C5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		BFF6497925C09ED80012A4C5 /* IdentityPublicAPITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityPublicAPITests.swift; sourceTree = "<group>"; };
-		BFF6498E25C0AC0F0012A4C5 /* ECIDTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ECIDTests.swift; sourceTree = "<group>"; };
-		BFF6499A25C0ACC00012A4C5 /* IdentityPropertiesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityPropertiesTests.swift; sourceTree = "<group>"; };
-		BFF649A025C0D29D0012A4C5 /* IdentityStateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityStateTests.swift; sourceTree = "<group>"; };
 		BFF649AC25C0EFE10012A4C5 /* IdentityMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityMap.swift; sourceTree = "<group>"; };
-		BFF649B625C0FC810012A4C5 /* IdentityMapTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityMapTests.swift; sourceTree = "<group>"; };
-		BFF64A5A25C4C5410012A4C5 /* EdgeIdentity+IdentityDirectTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "EdgeIdentity+IdentityDirectTests.swift"; sourceTree = "<group>"; };
-		BFF64AE725C8A9B40012A4C5 /* MockExtension.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MockExtension.swift; sourceTree = "<group>"; };
-		C47B40176808D37B24680AD5 /* Pods-TestApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TestApp.debug.xcconfig"; path = "Target Support Files/Pods-TestApp/Pods-TestApp.debug.xcconfig"; sourceTree = "<group>"; };
-		C7321A30094E7F594E3CF8C2 /* Pods-FunctionalTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FunctionalTests.debug.xcconfig"; path = "Target Support Files/Pods-FunctionalTests/Pods-FunctionalTests.debug.xcconfig"; sourceTree = "<group>"; };
-		D1A06D8E5AC518ED6EE0DA30 /* Pods-TestApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TestApp.release.xcconfig"; path = "Target Support Files/Pods-TestApp/Pods-TestApp.release.xcconfig"; sourceTree = "<group>"; };
-		D2EA948C6DC815299DA5AA0A /* Pods-FunctionalTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FunctionalTests.release.xcconfig"; path = "Target Support Files/Pods-FunctionalTests/Pods-FunctionalTests.release.xcconfig"; sourceTree = "<group>"; };
-		D32C1448F1838E6E028C4D67 /* Pods_UnitTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_UnitTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D43BAB1025BBA4F700B08CC0 /* AEPEdgeIdentity.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = AEPEdgeIdentity.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		D43BAB1325BBA4F700B08CC0 /* AEPEdgeIdentity.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AEPEdgeIdentity.h; sourceTree = "<group>"; };
 		D43BAB1425BBA4F700B08CC0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		D43BAB2525BBA8A800B08CC0 /* UnitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = UnitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		D43BAB2725BBA8A900B08CC0 /* IdentityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityTests.swift; sourceTree = "<group>"; };
-		D43BAB2925BBA8A900B08CC0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		D43BAB3625BBA8C700B08CC0 /* FunctionalTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FunctionalTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		D43BAB3A25BBA8C700B08CC0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		D43BAB6925BBAF6000B08CC0 /* Identity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Identity.swift; sourceTree = "<group>"; };
 		D43BAB7125BBAFC700B08CC0 /* IdentityConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IdentityConstants.swift; sourceTree = "<group>"; };
-		D43BABA725BBC4BA00B08CC0 /* TestApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		D43BABAB25BBC4BA00B08CC0 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		D43BABAD25BBC4BB00B08CC0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		D43BABB025BBC4BB00B08CC0 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
-		D43BABB225BBC4BB00B08CC0 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		D4498377284AB27300468A95 /* AdSupport.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AdSupport.framework; path = System/Library/Frameworks/AdSupport.framework; sourceTree = SDKROOT; };
-		E21DA6B9159175183322A361 /* Pods_TestAppObjC.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TestAppObjC.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		ECA750BAE73E19BC1FBF3E2E /* Pods-UnitTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-UnitTests.debug.xcconfig"; path = "Target Support Files/Pods-UnitTests/Pods-UnitTests.debug.xcconfig"; sourceTree = "<group>"; };
-		F823DBDD04E1F9BF72A00CB0 /* Pods-AEPEdgeIdentity.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AEPEdgeIdentity.debug.xcconfig"; path = "Target Support Files/Pods-AEPEdgeIdentity/Pods-AEPEdgeIdentity.debug.xcconfig"; sourceTree = "<group>"; };
+		E1D0C0DE0000000000000001 /* AEPCore.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AEPCore.xcframework; path = .deps/AEPCore.xcframework; sourceTree = "<group>"; };
+		E1D0C0DE0000000000000002 /* AEPRulesEngine.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AEPRulesEngine.xcframework; path = .deps/AEPRulesEngine.xcframework; sourceTree = "<group>"; };
+		E1D0C0DE0000000000000003 /* AEPServices.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = AEPServices.xcframework; path = .deps/AEPServices.xcframework; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		2EDF6175287CC36B007DCFCC /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				2EDF6177287CC36B007DCFCC /* AppTrackingTransparency.framework in Frameworks */,
-				ADA08ECF8DE574D4021875E2 /* Pods_TestApptvOS.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		B6F27EB92609146800C50A04 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				D4498378284AB27300468A95 /* AdSupport.framework in Frameworks */,
-				D4498376284AB0A000468A95 /* AppTrackingTransparency.framework in Frameworks */,
-				B4C3683F014E484CC244191C /* Pods_TestAppObjC.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		D43BAB0D25BBA4F700B08CC0 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				50641308119217B7683A86AA /* Pods_AEPEdgeIdentity.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D43BAB2225BBA8A800B08CC0 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				D43BAB2A25BBA8A900B08CC0 /* AEPEdgeIdentity.framework in Frameworks */,
-				7B1D076BED1CBA5F1B3A2646 /* Pods_UnitTests.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D43BAB3325BBA8C700B08CC0 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				D43BAB3B25BBA8C700B08CC0 /* AEPEdgeIdentity.framework in Frameworks */,
-				6E80E481DE3A53282C35B828 /* Pods_FunctionalTests.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D43BABA425BBC4BA00B08CC0 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				4CC3D10727D2CFD70055ACC6 /* AppTrackingTransparency.framework in Frameworks */,
-				6C83D252831B862FDB67D2E8 /* Pods_TestApp.framework in Frameworks */,
+				E1D0C0DE0000000000000011 /* AEPCore.xcframework in Frameworks */,
+				E1D0C0DE0000000000000012 /* AEPRulesEngine.xcframework in Frameworks */,
+				E1D0C0DE0000000000000013 /* AEPServices.xcframework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -285,33 +89,11 @@
 		0B5B2ACABDDBE64CBBCE2D00 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				D4498377284AB27300468A95 /* AdSupport.framework */,
-				4CC3D10627D2CFD70055ACC6 /* AppTrackingTransparency.framework */,
-				3F955AF4EC8D3303E0E75A85 /* Pods_AEPEdgeIdentity.framework */,
-				3C134E35F086FEE3EBB3C1E8 /* Pods_FunctionalTests.framework */,
-				A5912AA86D48F7E66E10AC83 /* Pods_TestApp.framework */,
-				E21DA6B9159175183322A361 /* Pods_TestAppObjC.framework */,
-				1DD402FC404C7E0DF4F16DC0 /* Pods_TestApptvOS.framework */,
-				D32C1448F1838E6E028C4D67 /* Pods_UnitTests.framework */,
+				E1D0C0DE0000000000000001 /* AEPCore.xcframework */,
+				E1D0C0DE0000000000000002 /* AEPRulesEngine.xcframework */,
+				E1D0C0DE0000000000000003 /* AEPServices.xcframework */,
 			);
 			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		B6F27EBD2609146800C50A04 /* TestAppObjC */ = {
-			isa = PBXGroup;
-			children = (
-				B6F27EBE2609146800C50A04 /* AppDelegate.h */,
-				B6F27EBF2609146800C50A04 /* AppDelegate.m */,
-				B6F27EC42609146800C50A04 /* ViewController.h */,
-				B6F27EC52609146800C50A04 /* ViewController.m */,
-				B6F27EC72609146800C50A04 /* Main.storyboard */,
-				B6F27ECA2609146A00C50A04 /* Assets.xcassets */,
-				B6F27ECC2609146A00C50A04 /* LaunchScreen.storyboard */,
-				B6F27ECF2609146A00C50A04 /* Info.plist */,
-				B6F27ED02609146A00C50A04 /* main.m */,
-			);
-			name = TestAppObjC;
-			path = SampleApps/TestAppObjC;
 			sourceTree = "<group>";
 		};
 		BF1DABA225D5B77700CCD574 /* Public */ = {
@@ -324,46 +106,11 @@
 			name = Public;
 			sourceTree = "<group>";
 		};
-		BFF64AE525C8A9B40012A4C5 /* Mocks */ = {
-			isa = PBXGroup;
-			children = (
-				BFF64AE725C8A9B40012A4C5 /* MockExtension.swift */,
-				583F02E600BC8F9ABC6A675B /* CollectionAwareMockDataStore.swift */,
-			);
-			name = Mocks;
-			path = Tests/Mocks;
-			sourceTree = "<group>";
-		};
-		D00D9C7ED5DCBE11F5BE521D /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				F823DBDD04E1F9BF72A00CB0 /* Pods-AEPEdgeIdentity.debug.xcconfig */,
-				1DB983800FEA77BE0A7A8139 /* Pods-AEPEdgeIdentity.release.xcconfig */,
-				C7321A30094E7F594E3CF8C2 /* Pods-FunctionalTests.debug.xcconfig */,
-				D2EA948C6DC815299DA5AA0A /* Pods-FunctionalTests.release.xcconfig */,
-				C47B40176808D37B24680AD5 /* Pods-TestApp.debug.xcconfig */,
-				D1A06D8E5AC518ED6EE0DA30 /* Pods-TestApp.release.xcconfig */,
-				AD3C06AABA5F980EB6685383 /* Pods-TestAppObjC.debug.xcconfig */,
-				3F04018E98F361A0DA81EAF3 /* Pods-TestAppObjC.release.xcconfig */,
-				7E694C5C8D2173BAD8F11953 /* Pods-TestApptvOS.debug.xcconfig */,
-				2C0F16D2707DE08114490890 /* Pods-TestApptvOS.release.xcconfig */,
-				ECA750BAE73E19BC1FBF3E2E /* Pods-UnitTests.debug.xcconfig */,
-				BCC70E689958CCD42A4DAA8A /* Pods-UnitTests.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		D43BAB0625BBA4F700B08CC0 = {
 			isa = PBXGroup;
 			children = (
 				D43BAB1225BBA4F700B08CC0 /* Sources */,
-				D43BAB2625BBA8A900B08CC0 /* UnitTests */,
-				D43BAB3725BBA8C700B08CC0 /* FunctionalTests */,
-				BFF64AE525C8A9B40012A4C5 /* Mocks */,
-				D43BABA825BBC4BA00B08CC0 /* TestApp */,
-				B6F27EBD2609146800C50A04 /* TestAppObjC */,
 				D43BAB1125BBA4F700B08CC0 /* Products */,
-				D00D9C7ED5DCBE11F5BE521D /* Pods */,
 				0B5B2ACABDDBE64CBBCE2D00 /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -372,11 +119,6 @@
 			isa = PBXGroup;
 			children = (
 				D43BAB1025BBA4F700B08CC0 /* AEPEdgeIdentity.framework */,
-				D43BAB2525BBA8A800B08CC0 /* UnitTests.xctest */,
-				D43BAB3625BBA8C700B08CC0 /* FunctionalTests.xctest */,
-				D43BABA725BBC4BA00B08CC0 /* TestApp.app */,
-				B6F27EBC2609146800C50A04 /* TestAppObjC.app */,
-				2EDF6181287CC36B007DCFCC /* TestApptvOS.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -388,7 +130,6 @@
 				BFF6491A25BFD1990012A4C5 /* ECID.swift */,
 				D43BAB6925BBAF6000B08CC0 /* Identity.swift */,
 				D43BAB7125BBAFC700B08CC0 /* IdentityConstants.swift */,
-				4C4B7D8D27A0CAC900C0CE25 /* Event+Identity.swift */,
 				BFF6492025BFD1CB0012A4C5 /* IdentityProperties.swift */,
 				BFF6492C25C087720012A4C5 /* IdentityState.swift */,
 				D43BAB1425BBA4F700B08CC0 /* Info.plist */,
@@ -400,63 +141,6 @@
 				7762280407335D715F297301 /* OperationalDataSync.swift */,
 			);
 			path = Sources;
-			sourceTree = "<group>";
-		};
-		D43BAB2625BBA8A900B08CC0 /* UnitTests */ = {
-			isa = PBXGroup;
-			children = (
-				BFF6498E25C0AC0F0012A4C5 /* ECIDTests.swift */,
-				BFF649B625C0FC810012A4C5 /* IdentityMapTests.swift */,
-				BFF6499A25C0ACC00012A4C5 /* IdentityPropertiesTests.swift */,
-				BFF6497925C09ED80012A4C5 /* IdentityPublicAPITests.swift */,
-				BFF649A025C0D29D0012A4C5 /* IdentityStateTests.swift */,
-				D43BAB2725BBA8A900B08CC0 /* IdentityTests.swift */,
-				AA000003000000000000AA01 /* IdentityTimezoneEventTests.swift */,
-				AA000013000000000000AA01 /* TimeZoneAttributeHandlerTests.swift */,
-				2EE7E6EB27FE9D2F00C4B12A /* URLUtilsTests.swift */,
-				D43BAB2925BBA8A900B08CC0 /* Info.plist */,
-				8195B889183C06B9E5CA2DE2 /* OperationalDataDeduplicatorTests.swift */,
-			);
-			name = UnitTests;
-			path = Tests/UnitTests;
-			sourceTree = "<group>";
-		};
-		D43BAB3725BBA8C700B08CC0 /* FunctionalTests */ = {
-			isa = PBXGroup;
-			children = (
-				BFF64A5A25C4C5410012A4C5 /* EdgeIdentity+IdentityDirectTests.swift */,
-				4C4B7D8B27A0CA2F00C0CE25 /* IdentityAdIDTests.swift */,
-				2ED365D428496BD600D2F717 /* IdentityGetUrlVariablesTests.swift */,
-				AA000001000000000000AA01 /* IdentityTimezoneTests.swift */,
-				D43BAB3A25BBA8C700B08CC0 /* Info.plist */,
-				871856BEA5EA74D401BE6EB9 /* IdentityOperationalDataTests.swift */,
-			);
-			name = FunctionalTests;
-			path = Tests/FunctionalTests;
-			sourceTree = "<group>";
-		};
-		D43BABA825BBC4BA00B08CC0 /* TestApp */ = {
-			isa = PBXGroup;
-			children = (
-				BFF6493D25C097560012A4C5 /* AppDelegate.swift */,
-				4CAD0F7A283C302400490A1F /* TestApp.storyboard */,
-				4CAD0F78283C155E00490A1F /* SceneDelegate.swift */,
-				4C820A872836F19C00609575 /* AdIdUtils.swift */,
-				D43BABAD25BBC4BB00B08CC0 /* Assets.xcassets */,
-				D43BABAB25BBC4BA00B08CC0 /* ContentView.swift */,
-				D43BABB225BBC4BB00B08CC0 /* Info.plist */,
-				D43BABAF25BBC4BB00B08CC0 /* Preview Content */,
-			);
-			name = TestApp;
-			path = SampleApps/TestApp;
-			sourceTree = "<group>";
-		};
-		D43BABAF25BBC4BB00B08CC0 /* Preview Content */ = {
-			isa = PBXGroup;
-			children = (
-				D43BABB025BBC4BB00B08CC0 /* Preview Assets.xcassets */,
-			);
-			path = "Preview Content";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -473,57 +157,14 @@
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		2EDF616C287CC36B007DCFCC /* TestApptvOS */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 2EDF617E287CC36B007DCFCC /* Build configuration list for PBXNativeTarget "TestApptvOS" */;
-			buildPhases = (
-				63DF9AB5DD33892080936292 /* [CP] Check Pods Manifest.lock */,
-				2EDF6170287CC36B007DCFCC /* Sources */,
-				2EDF6175287CC36B007DCFCC /* Frameworks */,
-				2EDF6178287CC36B007DCFCC /* Resources */,
-				2EDF617C287CC36B007DCFCC /* ShellScript */,
-				5DA4C48D3FC07F4252F7BAE3 /* [CP] Embed Pods Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				2EDF616D287CC36B007DCFCC /* PBXTargetDependency */,
-			);
-			name = TestApptvOS;
-			productName = AEPIdentityEdgeSampleApp;
-			productReference = 2EDF6181287CC36B007DCFCC /* TestApptvOS.app */;
-			productType = "com.apple.product-type.application";
-		};
-		B6F27EBB2609146800C50A04 /* TestAppObjC */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = B6F27ED42609146A00C50A04 /* Build configuration list for PBXNativeTarget "TestAppObjC" */;
-			buildPhases = (
-				068EA5021C4684265F3805AD /* [CP] Check Pods Manifest.lock */,
-				B6F27EB82609146800C50A04 /* Sources */,
-				B6F27EB92609146800C50A04 /* Frameworks */,
-				B6F27EBA2609146800C50A04 /* Resources */,
-				8A570A86E6FE159F77071E91 /* [CP] Embed Pods Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				B691DBBB260985BA00BC6B08 /* PBXTargetDependency */,
-			);
-			name = TestAppObjC;
-			productName = TestAppObjC;
-			productReference = B6F27EBC2609146800C50A04 /* TestAppObjC.app */;
-			productType = "com.apple.product-type.application";
-		};
 		D43BAB0F25BBA4F700B08CC0 /* AEPEdgeIdentity */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = D43BAB1825BBA4F700B08CC0 /* Build configuration list for PBXNativeTarget "AEPEdgeIdentity" */;
 			buildPhases = (
-				3CE52F3A0132BC1B9815A2A8 /* [CP] Check Pods Manifest.lock */,
 				D43BAB0B25BBA4F700B08CC0 /* Headers */,
 				D43BAB0C25BBA4F700B08CC0 /* Sources */,
 				D43BAB0D25BBA4F700B08CC0 /* Frameworks */,
 				D43BAB0E25BBA4F700B08CC0 /* Resources */,
-				D43BAC2025BF4A0C00B08CC0 /* ShellScript */,
 			);
 			buildRules = (
 			);
@@ -534,93 +175,18 @@
 			productReference = D43BAB1025BBA4F700B08CC0 /* AEPEdgeIdentity.framework */;
 			productType = "com.apple.product-type.framework";
 		};
-		D43BAB2425BBA8A800B08CC0 /* UnitTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = D43BAB2D25BBA8A900B08CC0 /* Build configuration list for PBXNativeTarget "UnitTests" */;
-			buildPhases = (
-				17F485A30202DB24ED89E8C5 /* [CP] Check Pods Manifest.lock */,
-				D43BAB2125BBA8A800B08CC0 /* Sources */,
-				D43BAB2225BBA8A800B08CC0 /* Frameworks */,
-				D43BAB2325BBA8A800B08CC0 /* Resources */,
-				D43BAC2125BF4A3A00B08CC0 /* ShellScript */,
-				0E83D132CB2172874020D488 /* [CP] Embed Pods Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				D43BAB2C25BBA8A900B08CC0 /* PBXTargetDependency */,
-			);
-			name = UnitTests;
-			productName = UnitTests;
-			productReference = D43BAB2525BBA8A800B08CC0 /* UnitTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		D43BAB3525BBA8C700B08CC0 /* FunctionalTests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = D43BAB3E25BBA8C700B08CC0 /* Build configuration list for PBXNativeTarget "FunctionalTests" */;
-			buildPhases = (
-				9E786B0F9254201A6B39356A /* [CP] Check Pods Manifest.lock */,
-				D43BAB3225BBA8C700B08CC0 /* Sources */,
-				D43BAB3325BBA8C700B08CC0 /* Frameworks */,
-				D43BAB3425BBA8C700B08CC0 /* Resources */,
-				D43BAC2225BF4A5C00B08CC0 /* ShellScript */,
-				367E3BE69B01E8E4DDDD5B71 /* [CP] Embed Pods Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				D43BAB3D25BBA8C700B08CC0 /* PBXTargetDependency */,
-			);
-			name = FunctionalTests;
-			productName = FunctionalTests;
-			productReference = D43BAB3625BBA8C700B08CC0 /* FunctionalTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		D43BABA625BBC4BA00B08CC0 /* TestApp */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = D43BABB525BBC4BB00B08CC0 /* Build configuration list for PBXNativeTarget "TestApp" */;
-			buildPhases = (
-				F66B08172EE946E25781E6EB /* [CP] Check Pods Manifest.lock */,
-				D43BABA325BBC4BA00B08CC0 /* Sources */,
-				D43BABA425BBC4BA00B08CC0 /* Frameworks */,
-				D43BABA525BBC4BA00B08CC0 /* Resources */,
-				D43BAC2325BF4A7F00B08CC0 /* ShellScript */,
-				5DE5B92F040B5D1900D3FCD7 /* [CP] Embed Pods Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				BFF649E025C160B60012A4C5 /* PBXTargetDependency */,
-			);
-			name = TestApp;
-			productName = AEPIdentityEdgeSampleApp;
-			productReference = D43BABA725BBC4BA00B08CC0 /* TestApp.app */;
-			productType = "com.apple.product-type.application";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
 		D43BAB0725BBA4F700B08CC0 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastSwiftUpdateCheck = 1230;
-				LastUpgradeCheck = 1520;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
 				TargetAttributes = {
-					B6F27EBB2609146800C50A04 = {
-						CreatedOnToolsVersion = 12.4;
-					};
 					D43BAB0F25BBA4F700B08CC0 = {
 						CreatedOnToolsVersion = 12.3;
 						LastSwiftMigration = 1230;
-					};
-					D43BAB2425BBA8A800B08CC0 = {
-						CreatedOnToolsVersion = 12.3;
-					};
-					D43BAB3525BBA8C700B08CC0 = {
-						CreatedOnToolsVersion = 12.3;
-					};
-					D43BABA625BBC4BA00B08CC0 = {
-						CreatedOnToolsVersion = 12.3;
 					};
 					D45D74A325FB1BCD00D6FFDE = {
 						CreatedOnToolsVersion = 12.4;
@@ -641,36 +207,12 @@
 			projectRoot = "";
 			targets = (
 				D43BAB0F25BBA4F700B08CC0 /* AEPEdgeIdentity */,
-				D43BAB2425BBA8A800B08CC0 /* UnitTests */,
-				D43BAB3525BBA8C700B08CC0 /* FunctionalTests */,
-				D43BABA625BBC4BA00B08CC0 /* TestApp */,
 				D45D74A325FB1BCD00D6FFDE /* AEPEdgeIdentityXCF */,
-				B6F27EBB2609146800C50A04 /* TestAppObjC */,
-				2EDF616C287CC36B007DCFCC /* TestApptvOS */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		2EDF6178287CC36B007DCFCC /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				2EDF6179287CC36B007DCFCC /* Preview Assets.xcassets in Resources */,
-				2EDF617B287CC36B007DCFCC /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		B6F27EBA2609146800C50A04 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				B6F27ECE2609146A00C50A04 /* LaunchScreen.storyboard in Resources */,
-				B6F27ECB2609146A00C50A04 /* Assets.xcassets in Resources */,
-				B6F27EC92609146800C50A04 /* Main.storyboard in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		D43BAB0E25BBA4F700B08CC0 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -678,364 +220,12 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		D43BAB2325BBA8A800B08CC0 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D43BAB3425BBA8C700B08CC0 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D43BABA525BBC4BA00B08CC0 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				D43BABB125BBC4BB00B08CC0 /* Preview Assets.xcassets in Resources */,
-				4CAD0F7B283C302400490A1F /* TestApp.storyboard in Resources */,
-				D43BABAE25BBC4BB00B08CC0 /* Assets.xcassets in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		068EA5021C4684265F3805AD /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-TestAppObjC-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		0E83D132CB2172874020D488 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-UnitTests/Pods-UnitTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-UnitTests/Pods-UnitTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-UnitTests/Pods-UnitTests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		17F485A30202DB24ED89E8C5 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-UnitTests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		2EDF617C287CC36B007DCFCC /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "if which swiftlint >/dev/null; then\n    ./Pods/SwiftLint/swiftlint lint --config ${SRCROOT}/.swiftlint.yml SampleApps/TestApp\nelse\n    echo \"SwiftLint is not installed, please run the pod install command from the project root directory.\"\nfi\n";
-		};
-		367E3BE69B01E8E4DDDD5B71 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-FunctionalTests/Pods-FunctionalTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-FunctionalTests/Pods-FunctionalTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FunctionalTests/Pods-FunctionalTests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		3CE52F3A0132BC1B9815A2A8 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-AEPEdgeIdentity-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		5DA4C48D3FC07F4252F7BAE3 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TestApptvOS/Pods-TestApptvOS-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TestApptvOS/Pods-TestApptvOS-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TestApptvOS/Pods-TestApptvOS-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		5DE5B92F040B5D1900D3FCD7 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TestApp/Pods-TestApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TestApp/Pods-TestApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TestApp/Pods-TestApp-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		63DF9AB5DD33892080936292 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-TestApptvOS-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		8A570A86E6FE159F77071E91 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TestAppObjC/Pods-TestAppObjC-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TestAppObjC/Pods-TestAppObjC-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TestAppObjC/Pods-TestAppObjC-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		9E786B0F9254201A6B39356A /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-FunctionalTests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		D43BAC2025BF4A0C00B08CC0 /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "if which ${PODS_ROOT}/SwiftLint/swiftlint >/dev/null; then\n    ${PODS_ROOT}/SwiftLint/swiftlint lint --config ${SRCROOT}/.swiftlint.yml Sources\nelse\n    echo \"warning: SwiftLint is not installed, please run the pod install command from the project root directory.\"\nfi\n";
-		};
-		D43BAC2125BF4A3A00B08CC0 /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "if which ${PODS_ROOT}/SwiftLint/swiftlint >/dev/null; then\n    ${PODS_ROOT}/SwiftLint/swiftlint lint --config ${SRCROOT}/Tests/.swiftlint.yml --lenient Tests/UnitTests\nelse\n    echo \"warning: SwiftLint is not installed, please run the pod install command from the project root directory.\"\nfi\n";
-		};
-		D43BAC2225BF4A5C00B08CC0 /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "if which ${PODS_ROOT}/SwiftLint/swiftlint >/dev/null; then\n    ${PODS_ROOT}/SwiftLint/swiftlint lint --config ${SRCROOT}/Tests/.swiftlint.yml --lenient Tests/FunctionalTests\nelse\n    echo \"warning: SwiftLint is not installed, please run the pod install command from the project root directory.\"\nfi\n";
-		};
-		D43BAC2325BF4A7F00B08CC0 /* ShellScript */ = {
-			isa = PBXShellScriptBuildPhase;
-			alwaysOutOfDate = 1;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-			);
-			outputFileListPaths = (
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "if which swiftlint >/dev/null; then\n    ./Pods/SwiftLint/swiftlint lint --config ${SRCROOT}/.swiftlint.yml SampleApps/TestApp\nelse\n    echo \"SwiftLint is not installed, please run the pod install command from the project root directory.\"\nfi\n";
-		};
-		F66B08172EE946E25781E6EB /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-TestApp-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		2EDF6170287CC36B007DCFCC /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				2EDF6171287CC36B007DCFCC /* SceneDelegate.swift in Sources */,
-				2EDF6172287CC36B007DCFCC /* AppDelegate.swift in Sources */,
-				2EDF6173287CC36B007DCFCC /* AdIdUtils.swift in Sources */,
-				2EDF6174287CC36B007DCFCC /* ContentView.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		B6F27EB82609146800C50A04 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				B6F27EC62609146800C50A04 /* ViewController.m in Sources */,
-				B6F27EC02609146800C50A04 /* AppDelegate.m in Sources */,
-				B6F27ED12609146A00C50A04 /* main.m in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		D43BAB0C25BBA4F700B08CC0 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -1056,89 +246,9 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		D43BAB2125BBA8A800B08CC0 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				4C4B7D9227A111A500C0CE25 /* IdentityConstants.swift in Sources */,
-				BFF6497A25C09ED80012A4C5 /* IdentityPublicAPITests.swift in Sources */,
-				BFF6499B25C0ACC00012A4C5 /* IdentityPropertiesTests.swift in Sources */,
-				2EE7E6ED27FE9D8600C4B12A /* URLUtilsTests.swift in Sources */,
-				BFF6498F25C0AC0F0012A4C5 /* ECIDTests.swift in Sources */,
-				BFF649A125C0D29D0012A4C5 /* IdentityStateTests.swift in Sources */,
-				BFF64AEB25C8A9B40012A4C5 /* MockExtension.swift in Sources */,
-				D43BAB2825BBA8A900B08CC0 /* IdentityTests.swift in Sources */,
-				AA000004000000000000AA01 /* IdentityTimezoneEventTests.swift in Sources */,
-				AA000014000000000000AA01 /* TimeZoneAttributeHandlerTests.swift in Sources */,
-				AA000010000000000000AA01 /* ProfileAttributeHandler.swift in Sources */,
-				AA000012000000000000AA01 /* TimeZoneAttributeHandler.swift in Sources */,
-				BFF649B725C0FC810012A4C5 /* IdentityMapTests.swift in Sources */,
-				5E219F778EB54EE70710C0D2 /* CollectionAwareMockDataStore.swift in Sources */,
-				FE556EFCFFFCCCFC8DEB7679 /* OperationalDataDeduplicator.swift in Sources */,
-				6793B4F4D52F11EC1B1A5A85 /* OperationalDataDeduplicatorTests.swift in Sources */,
-				69F6A2B424ECFBC175619B06 /* OperationalDataSync.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D43BAB3225BBA8C700B08CC0 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				4C4B7D9127A1114600C0CE25 /* IdentityConstants.swift in Sources */,
-				BFF64A6025C4C63F0012A4C5 /* EdgeIdentity+IdentityDirectTests.swift in Sources */,
-				4C4B7D9027A0CAC900C0CE25 /* Event+Identity.swift in Sources */,
-				4C4B7D8C27A0CA2F00C0CE25 /* IdentityAdIDTests.swift in Sources */,
-				2ED365D528496BD600D2F717 /* IdentityGetUrlVariablesTests.swift in Sources */,
-				AA000002000000000000AA01 /* IdentityTimezoneTests.swift in Sources */,
-				BFF64AEC25C8A9B40012A4C5 /* MockExtension.swift in Sources */,
-				AA000016000000000000AA01 /* ProfileAttributeHandler.swift in Sources */,
-				AA000018000000000000AA01 /* TimeZoneAttributeHandler.swift in Sources */,
-				3E5401F1480C92FDBCEEC907 /* IdentityOperationalDataTests.swift in Sources */,
-				61F41CC3CE6E392653635464 /* CollectionAwareMockDataStore.swift in Sources */,
-				B26F1EF96B502216B5F82530 /* OperationalDataDeduplicator.swift in Sources */,
-				6E74B57ABB4FECD054878A88 /* OperationalDataSync.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		D43BABA325BBC4BA00B08CC0 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				4CAD0F79283C155E00490A1F /* SceneDelegate.swift in Sources */,
-				BFF6493E25C097560012A4C5 /* AppDelegate.swift in Sources */,
-				4C820A882836F19C00609575 /* AdIdUtils.swift in Sources */,
-				D43BABAC25BBC4BA00B08CC0 /* ContentView.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		2EDF616D287CC36B007DCFCC /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = D43BAB0F25BBA4F700B08CC0 /* AEPEdgeIdentity */;
-			targetProxy = 2EDF616E287CC36B007DCFCC /* PBXContainerItemProxy */;
-		};
-		B691DBBB260985BA00BC6B08 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = D43BAB0F25BBA4F700B08CC0 /* AEPEdgeIdentity */;
-			targetProxy = B691DBBA260985BA00BC6B08 /* PBXContainerItemProxy */;
-		};
-		BFF649E025C160B60012A4C5 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = D43BAB0F25BBA4F700B08CC0 /* AEPEdgeIdentity */;
-			targetProxy = BFF649DF25C160B60012A4C5 /* PBXContainerItemProxy */;
-		};
-		D43BAB2C25BBA8A900B08CC0 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = D43BAB0F25BBA4F700B08CC0 /* AEPEdgeIdentity */;
-			targetProxy = D43BAB2B25BBA8A900B08CC0 /* PBXContainerItemProxy */;
-		};
-		D43BAB3D25BBA8C700B08CC0 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = D43BAB0F25BBA4F700B08CC0 /* AEPEdgeIdentity */;
-			targetProxy = D43BAB3C25BBA8C700B08CC0 /* PBXContainerItemProxy */;
-		};
 		D45D74AD25FB1C0000D6FFDE /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = D43BAB0F25BBA4F700B08CC0 /* AEPEdgeIdentity */;
@@ -1147,122 +257,9 @@
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
-		B6F27EC72609146800C50A04 /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				B6F27EC82609146800C50A04 /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
-		B6F27ECC2609146A00C50A04 /* LaunchScreen.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				B6F27ECD2609146A00C50A04 /* Base */,
-			);
-			name = LaunchScreen.storyboard;
-			sourceTree = "<group>";
-		};
 /* End PBXVariantGroup section */
 
 /* Begin XCBuildConfiguration section */
-		2EDF617F287CC36B007DCFCC /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 7E694C5C8D2173BAD8F11953 /* Pods-TestApptvOS.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"SampleApps/TestApp/Preview Content\"";
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = SampleApps/TestApp/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.mobile.TestApp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = appletvos;
-				SUPPORTED_PLATFORMS = "appletvsimulator appletvos";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 3;
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Debug;
-		};
-		2EDF6180287CC36B007DCFCC /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 2C0F16D2707DE08114490890 /* Pods-TestApptvOS.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"SampleApps/TestApp/Preview Content\"";
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = SampleApps/TestApp/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				ONLY_ACTIVE_ARCH = NO;
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.mobile.TestApp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = appletvos;
-				SUPPORTED_PLATFORMS = "appletvsimulator appletvos";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 3;
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Release;
-		};
-		B6F27ED22609146A00C50A04 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = AD3C06AABA5F980EB6685383 /* Pods-TestAppObjC.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				INFOPLIST_FILE = SampleApps/TestAppObjC/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.TestAppObjC;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Debug;
-		};
-		B6F27ED32609146A00C50A04 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3F04018E98F361A0DA81EAF3 /* Pods-TestAppObjC.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				INFOPLIST_FILE = SampleApps/TestAppObjC/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.TestAppObjC;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Release;
-		};
 		D43BAB1625BBA4F700B08CC0 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1395,7 +392,6 @@
 		};
 		D43BAB1925BBA4F700B08CC0 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F823DBDD04E1F9BF72A00CB0 /* Pods-AEPEdgeIdentity.debug.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "";
@@ -1420,7 +416,7 @@
 				SKIP_INSTALL = YES;
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = "$(AEPEDGEIDENTITY_SWIFT_VERSION:default=5.0)";
 				TARGETED_DEVICE_FAMILY = "1,2,3";
 				TVOS_DEPLOYMENT_TARGET = 15.0;
 			};
@@ -1428,7 +424,6 @@
 		};
 		D43BAB1A25BBA4F700B08CC0 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 1DB983800FEA77BE0A7A8139 /* Pods-AEPEdgeIdentity.release.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_IDENTITY = "";
@@ -1452,143 +447,8 @@
 				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
 				SKIP_INSTALL = YES;
 				SUPPORTS_MACCATALYST = NO;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = "$(AEPEDGEIDENTITY_SWIFT_VERSION:default=5.0)";
 				TARGETED_DEVICE_FAMILY = "1,2,3";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Release;
-		};
-		D43BAB2E25BBA8A900B08CC0 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = ECA750BAE73E19BC1FBF3E2E /* Pods-UnitTests.debug.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				INFOPLIST_FILE = Tests/UnitTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.mobile.UnitTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,3";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Debug;
-		};
-		D43BAB2F25BBA8A900B08CC0 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = BCC70E689958CCD42A4DAA8A /* Pods-UnitTests.release.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				INFOPLIST_FILE = Tests/UnitTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.mobile.UnitTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,3";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Release;
-		};
-		D43BAB3F25BBA8C700B08CC0 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = C7321A30094E7F594E3CF8C2 /* Pods-FunctionalTests.debug.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				INFOPLIST_FILE = Tests/FunctionalTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.mobile.FunctionalTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,3";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Debug;
-		};
-		D43BAB4025BBA8C700B08CC0 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = D2EA948C6DC815299DA5AA0A /* Pods-FunctionalTests.release.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				INFOPLIST_FILE = Tests/FunctionalTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@loader_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.mobile.FunctionalTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,3";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Release;
-		};
-		D43BABB325BBC4BB00B08CC0 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = C47B40176808D37B24680AD5 /* Pods-TestApp.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"SampleApps/TestApp/Preview Content\"";
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = SampleApps/TestApp/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.mobile.TestApp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TVOS_DEPLOYMENT_TARGET = 15.0;
-			};
-			name = Debug;
-		};
-		D43BABB425BBC4BB00B08CC0 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = D1A06D8E5AC518ED6EE0DA30 /* Pods-TestApp.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"SampleApps/TestApp/Preview Content\"";
-				DEVELOPMENT_TEAM = FKGEE875K4;
-				ENABLE_PREVIEWS = YES;
-				INFOPLIST_FILE = SampleApps/TestApp/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				ONLY_ACTIVE_ARCH = NO;
-				PRODUCT_BUNDLE_IDENTIFIER = com.adobe.mobile.TestApp;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
 				TVOS_DEPLOYMENT_TARGET = 15.0;
 			};
 			name = Release;
@@ -1616,24 +476,6 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2EDF617E287CC36B007DCFCC /* Build configuration list for PBXNativeTarget "TestApptvOS" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				2EDF617F287CC36B007DCFCC /* Debug */,
-				2EDF6180287CC36B007DCFCC /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		B6F27ED42609146A00C50A04 /* Build configuration list for PBXNativeTarget "TestAppObjC" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				B6F27ED22609146A00C50A04 /* Debug */,
-				B6F27ED32609146A00C50A04 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		D43BAB0A25BBA4F700B08CC0 /* Build configuration list for PBXProject "AEPEdgeIdentity" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -1648,33 +490,6 @@
 			buildConfigurations = (
 				D43BAB1925BBA4F700B08CC0 /* Debug */,
 				D43BAB1A25BBA4F700B08CC0 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		D43BAB2D25BBA8A900B08CC0 /* Build configuration list for PBXNativeTarget "UnitTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				D43BAB2E25BBA8A900B08CC0 /* Debug */,
-				D43BAB2F25BBA8A900B08CC0 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		D43BAB3E25BBA8C700B08CC0 /* Build configuration list for PBXNativeTarget "FunctionalTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				D43BAB3F25BBA8C700B08CC0 /* Debug */,
-				D43BAB4025BBA8C700B08CC0 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		D43BABB525BBC4BB00B08CC0 /* Build configuration list for PBXNativeTarget "TestApp" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				D43BABB325BBC4BB00B08CC0 /* Debug */,
-				D43BABB425BBC4BB00B08CC0 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
